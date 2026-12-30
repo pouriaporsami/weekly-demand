@@ -1,0 +1,12 @@
+.env*
+node_modules/
+.next/
+out/
+__pycache__/
+.venv/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+*.sqlite
+*.inspect.ndjson
